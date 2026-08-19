@@ -245,7 +245,7 @@ function App() {
         <div className="drawer-head"><div><span className="eyebrow">Your Selection</span><h2>Your Bag <small>{cartCount}</small></h2></div><button className="icon-button" onClick={() => setBagOpen(false)}><Icon name="close"/></button></div>
         {cart.length === 0 ? <div className="empty-bag"><div className="empty-icon"><Icon name="bag" size={28}/></div><h3>Your bag is waiting.</h3><p>Add a piece from the new arrivals and make it yours.</p><button className="button solid" onClick={() => {setBagOpen(false); scrollTo('new-arrivals')}}>Explore New Arrivals</button></div> : <>
           <div className="bag-items">{cart.map((item, i) => <div className="bag-item" key={`${item.id}-${i}`}><div className={`bag-thumb ${item.tone}`} /><div><strong>{item.name}</strong><span>₹{item.price.toLocaleString('en-IN')}</span></div></div>)}</div>
-          <div className="bag-summary"><div><span>Subtotal</span><strong>₹{cartTotal.toLocaleString('en-IN')}</strong></div><small>Shipping calculated at checkout.</small><button className="button solid" onClick={() => notify('Checkout is ready to connect')}>Proceed to Checkout <Icon name="arrow" size={16}/></button></div>
+          <div className="bag-summary"><div><span>Subtotal</span><strong>₹{cartTotal.toLocaleString('en-IN')}</strong></div><small>Shipping calculated at checkout.</small><button className="button solid" onClick={() => notify('Not available')}>Proceed to Checkout <Icon name="arrow" size={16}/></button></div>
         </>}
       </aside></div>}
 
